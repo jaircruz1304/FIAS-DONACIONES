@@ -15,7 +15,7 @@
     "expediente": "https://fiasec-my.sharepoint.com/:f:/g/personal/jcruzg_fias_org_ec/IgCjANFSRQoGR4KxyYiCF_88ASMDsIYwGHjuOjjtmEGi0Z8?e=6maLZT",
     "detalle": "Ingreso a e-SBYE el 04/06/2025 ante la Dirección Zonal 4 Manabí del Ministerio de Ambiente y Energía. Acta de entrega-recepción N.° 00000003.",
     "observaciones": "Pendiente cambio de propietario en el SRI y matrículas a nombre del beneficiario; los bienes continúan registrados a nombre de FIAS.",
-    "diasGestion": 596,
+    "diasGestion": 623,
     "semaforo": "Crítico"
   },
   {
@@ -34,7 +34,7 @@
     "expediente": "https://fiasec-my.sharepoint.com/:f:/g/personal/jcruzg_fias_org_ec/IgBWAnd3qSp8SI_sggsn6KG5AUGrxc62UOq50eE4LEmZ0fQ?e=dple2q",
     "detalle": "Trámite iniciado mediante Oficio Nro. OF-FIAS-DE-2026-144 de 06/03/2026; requerimientos atendidos mediante Oficio Nro. OF-FIAS-DE-2026-0294 de 21/05/2026; monto corregido mediante Oficio Nro. OF-FIAS-DE-2026-302 de 27/05/2026.",
     "observaciones": "El trámite continúa en gestión interna del MAE para la emisión de informes de necesidad, consolidación de información y posterior suscripción del acta de transferencia.",
-    "diasGestion": 245,
+    "diasGestion": 272,
     "semaforo": "Crítico"
   },
   {
@@ -53,7 +53,7 @@
     "expediente": "https://fiasec-my.sharepoint.com/:f:/g/personal/jcruzg_fias_org_ec/IgA2hKkDWjZ_QbZACHwqx876ATMazos14WQ6xVSILhKuoAM?e=Oblms6",
     "detalle": "Completo",
     "observaciones": "Completo",
-    "diasGestion": 254,
+    "diasGestion": 281,
     "semaforo": "Finalizado"
   },
   {
@@ -72,7 +72,7 @@
     "expediente": "https://fiasec-my.sharepoint.com/:f:/g/personal/jcruzg_fias_org_ec/IgAjAUmzFTKCTJ7zlYECjVatAWrZIHaKD3pZzdRU_iveZZM?e=LZlhJn",
     "detalle": "",
     "observaciones": "",
-    "diasGestion": 120,
+    "diasGestion": 147,
     "semaforo": "Crítico"
   },
   {
@@ -91,7 +91,7 @@
     "expediente": "https://fiasec-my.sharepoint.com/:f:/g/personal/jcruzg_fias_org_ec/IgDI5_2EQtPSQKXuLlTyQqxKAZ3l1tmpGUYfOiyp5ozSxgk?e=V0Wfjw",
     "detalle": "Completo",
     "observaciones": "Completo",
-    "diasGestion": 176,
+    "diasGestion": 203,
     "semaforo": "Finalizado"
   },
   {
@@ -110,7 +110,7 @@
     "expediente": "https://fiasec-my.sharepoint.com/:f:/g/personal/jcruzg_fias_org_ec/IgAvJbBMfq8ER6xXourLil9aAQhGv_ydKAQNZ1jrI84Dzcc?e=05a3WG",
     "detalle": "En espera de respuesta del MAE, se ha remitido por parte de FIAS (Nro. OF-FIAS-DE-2026-522) fichas de los vehiculos con datos solicitados por MAE (MAE-COGAF-2026-0328-OF) - Se verificara los vehículos el 9 de noviembre del 2026 a las 9:30am.",
     "observaciones": "Avanznado con las gestiones de verificacion de bienes.",
-    "diasGestion": 50,
+    "diasGestion": 77,
     "semaforo": "Atención"
   },
   {
@@ -121,16 +121,16 @@
     "valor": 174435.86,
     "fechaIntencion": "2026-08-31",
     "respuesta": "Aceptado",
-    "fechaActa": "",
-    "estado": "Iniciado",
+    "fechaActa": "2025-11-25",
+    "estado": "En proceso",
     "avance": 0.75,
-    "proximaAccion": "Aceptación recbida el 31 de Octubre del 2026, esta en revision de Asesor Jurídico la tranferencia, previo a la firma del DE",
-    "responsable": "Asesori Jrudifo FIAS/ Dirección Eejcutiva",
+    "proximaAccion": "Falta Firma de la Coordinacion adminsitraiva finacniera del MAE y se procedera a la entrega de bienes a MAE,",
+    "responsable": "Coordinacion REM II-III",
     "expediente": "https://fiasec-my.sharepoint.com/:f:/g/personal/jcruzg_fias_org_ec/IgAk7bqePBIbS555cXUkno5aAfrlf7SYWPUJE7udGftJXnE?e=VIzxsM",
-    "detalle": "Aceptación recbida el 31 de Octubre del 2026, esta en revision de Asesor Jurídico la tranferencia, previo a la firma del DE",
-    "observaciones": "Solo falta firmar las actas de transferecia FIAS y MAE",
-    "diasGestion": 67,
-    "semaforo": "Atención"
+    "detalle": "En proceso",
+    "observaciones": "Falta Firma de la Coordinacion adminsitraiva finacniera del MAE y se procedera a la entrega de bienes a MAE,",
+    "diasGestion": 94,
+    "semaforo": "Crítico"
   },
   {
     "nro": 8,
@@ -139,16 +139,16 @@
     "descripcion": "Uniformes",
     "valor": 30726.85,
     "fechaIntencion": "2026-09-21",
-    "respuesta": "Sin respuesta",
+    "respuesta": "Aceptado",
     "fechaActa": "",
-    "estado": "Iniciado",
-    "avance": 0.25,
-    "proximaAccion": "A ESPERA DE RESPUESTA DEL MAE/",
+    "estado": "En proceso",
+    "avance": 0.5,
+    "proximaAccion": "En juridico FIAS para revision previa firma del acta.",
     "responsable": "Administrativo Financiero MAE / FIAS",
     "expediente": "https://fiasec-my.sharepoint.com/:f:/g/personal/jcruzg_fias_org_ec/IgB2sJ1PGYIuRper2S0KWXtXATIvsGcK0bO90FADw6LbJAw?e=uZsdt7",
-    "detalle": "Iniciado",
+    "detalle": "En proceso",
     "observaciones": "",
-    "diasGestion": 46,
+    "diasGestion": 73,
     "semaforo": "Atención"
   }
 ]
